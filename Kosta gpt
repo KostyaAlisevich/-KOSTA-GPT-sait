@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOSTA GPT — умный помощник</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #020617, #0f172a);
+    color: #fff;
+}
+
+header {
+    padding: 30px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #cbd5f5;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 22px;
+    background: #22c55e;
+    color: #000;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.section {
+    padding: 30px 15px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background: #020617;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #1e293b;
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.feature {
+    background: #020617;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #1e293b;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🤖 KOSTA GPT</h1>
+    <p>Умный AI-помощник для общения, идей и обучения</p>
+    <a class="btn" href="https://www.webintoapp.com/store/1043610" target="_blank">
+        ⬇ Скачать KOSTA GPT
+    </a>
+</header>
+
+<div class="section">
+    <div class="card">
+        <h2>Что такое KOSTA GPT?</h2>
+        <p>
+            KOSTA GPT — это современное приложение на базе искусственного интеллекта,
+            которое помогает отвечать на вопросы, придумывать идеи, тексты,
+            сценарии и многое другое.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Возможности</h2>
+        <div class="features">
+            <div class="feature">⚡ Мгновенные ответы</div>
+            <div class="feature">📚 Помощь в учёбе</div>
+            <div class="feature">✍ Создание текстов и идей</div>
+            <div class="feature">💡 Простое и удобное приложение</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Почему стоит попробовать?</h2>
+        <p>
+            KOSTA GPT подходит школьникам, студентам и всем,
+            кому нужен умный цифровой помощник прямо в телефоне.
+        </p>
+        <a class="btn" href="https://www.webintoapp.com/store/1043610" target="_blank">
+            Скачать приложение
+        </a>
+    </div>
+</div>
+
+<footer>
+    © 2025 KOSTA GPT • Все права защищены
+</footer>
+
+</body>
+</html>
